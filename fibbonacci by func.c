@@ -1,6 +1,6 @@
 #include<stdio.h>
 int fib(int n);
-int main()
+int main() // 1st C language github//
 {
     int n;
     printf("Enter the value of n:");
